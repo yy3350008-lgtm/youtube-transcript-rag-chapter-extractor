@@ -1,0 +1,12 @@
+{
+  "video-transcript-extracted": {
+    "eventTitle": "YouTube Video Metadata, Chapters & Transcript Extracted",
+    "eventDescription": "Charged per YouTube video processed with full metadata, channel telemetry, chapter timeline, and multi-language transcript/digest ($3.00 per 1,000 videos).",
+    "eventPriceUsd": 0.003
+  },
+  "ai-rag-chapter-chunk": {
+    "eventTitle": "Timestamped Semantic AI / RAG Vector Chunk Generated",
+    "eventDescription": "Charged per chapter-aligned, timestamp-linked Markdown vector chunk emitted with SHA-256 vector ID and MCP resource URI ($0.50 per 1,000 chunks).",
+    "eventPriceUsd": 0.0005
+  }
+}

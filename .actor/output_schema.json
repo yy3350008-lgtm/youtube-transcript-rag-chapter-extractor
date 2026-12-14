@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "YouTube Transcript, Chapters & AI RAG Markdown Chunker Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "YouTube Video Transcript & Semantic RAG Chunks Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "transcriptBundle": {
+      "type": "string",
+      "title": "Merged LLM & NotebookLM Markdown Digest (YOUTUBE_RAG_BUNDLE.md)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/YOUTUBE_RAG_BUNDLE.md"
+    },
+    "mcpChunksJson": {
+      "type": "string",
+      "title": "Vector DB & MCP Resource Chunks JSON (MCP_VIDEO_CHUNKS.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/MCP_VIDEO_CHUNKS.json"
+    },
+    "billingTelemetry": {
+      "type": "string",
+      "title": "Pay-Per-Event Billing & Unit Telemetry (BILLING_TELEMETRY.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/BILLING_TELEMETRY.json"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "YouTube Transcript, Chapters & AI RAG Markdown Chunker Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "videoUrls": {
+      "title": "YouTube Video URLs or Video IDs",
+      "type": "array",
+      "description": "List of YouTube URLs (watch?v=..., youtu.be/..., /shorts/...) or 11-character YouTube video IDs.",
+      "editor": "stringList",
+      "default": [
+        "https://www.youtube.com/watch?v=aircAruvnKk",
+        "https://www.youtube.com/watch?v=kCc8FmEb1nY"
+      ],
+      "prefill": [
+        "https://www.youtube.com/watch?v=aircAruvnKk",
+        "https://www.youtube.com/watch?v=kCc8FmEb1nY"
+      ]
+    },
+    "preferredLanguages": {
+      "title": "Preferred Transcript Languages",
+      "type": "array",
+      "description": "Ordered ISO language codes to prioritize when fetching subtitles (automatically falls back to available auto-generated captions).",
+      "editor": "stringList",
+      "default": [
+        "en",
+        "en-US",
+        "en-GB",
+        "zh-Hans",
+        "zh",
+        "es",
+        "ja"
+      ]
+    },
+    "targetChunkChars": {
+      "title": "Target RAG Chunk Size (Characters)",
+      "type": "integer",
+      "description": "Approximate character budget per timestamped semantic RAG chunk.",
+      "default": 1400,
+      "minimum": 300,
+      "maximum": 8000
+    },
+    "includeFullTranscriptText": {
+      "title": "Include Full Merged Transcript in Dataset Row",
+      "type": "boolean",
+      "description": "Include the complete plain-text and Markdown transcript alongside semantic RAG chunks.",
+      "default": true
+    }
+  },
+  "required": []
+}

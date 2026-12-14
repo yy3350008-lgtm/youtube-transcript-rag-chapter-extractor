@@ -1,0 +1,78 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "YouTube Video Metadata, Transcript & RAG Chunks Overview",
+      "transformation": {
+        "fields": [
+          "videoId",
+          "title",
+          "channelName",
+          "durationFormatted",
+          "viewCount",
+          "publishDate",
+          "transcriptLanguage",
+          "transcriptSource",
+          "wordCount",
+          "chaptersCount",
+          "ragChunksCount",
+          "videoUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "videoId": {
+            "label": "Video ID",
+            "format": "text"
+          },
+          "title": {
+            "label": "Video Title",
+            "format": "text"
+          },
+          "channelName": {
+            "label": "Channel",
+            "format": "text"
+          },
+          "durationFormatted": {
+            "label": "Duration",
+            "format": "text"
+          },
+          "viewCount": {
+            "label": "Views",
+            "format": "number"
+          },
+          "publishDate": {
+            "label": "Published",
+            "format": "text"
+          },
+          "transcriptLanguage": {
+            "label": "Lang",
+            "format": "text"
+          },
+          "transcriptSource": {
+            "label": "Caption Source",
+            "format": "text"
+          },
+          "wordCount": {
+            "label": "Word Count",
+            "format": "number"
+          },
+          "chaptersCount": {
+            "label": "Chapters",
+            "format": "number"
+          },
+          "ragChunksCount": {
+            "label": "RAG Chunks",
+            "format": "number"
+          },
+          "videoUrl": {
+            "label": "YouTube URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

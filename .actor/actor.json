@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "name": "youtube-transcript-rag-chapter-extractor",
+  "title": "YouTube Transcript, Chapters & AI RAG Markdown Chunker",
+  "description": "Zero-browser YouTube video transcript, metadata, timestamped chapters, and semantic AI/RAG Markdown chunk extractor with clickable timestamp deep-links, SHA-256 vector IDs, and MCP resource envelopes for AI Agents, n8n, Make, and Vector DBs.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "categories": [
+    "AI",
+    "SOCIAL_MEDIA",
+    "MCP_SERVERS",
+    "DEVELOPER_TOOLS"
+  ],
+  "minMemoryMbytes": 128,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
