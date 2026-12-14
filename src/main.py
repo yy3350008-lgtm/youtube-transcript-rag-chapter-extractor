@@ -234,12 +234,11 @@ async def fetch_metadata_and_fallback_captions(
             timeout=15.0,
         )
         if rh.status_code == 200:
-            m_pr = re.search(r"ytInitialPlayerResponse\s*=\s*(\{.+?\})\s*;\s*(?:var\s+meta|<\/script>)", rh.text, re.S)
-            if not m_pr:
-                m_pr = re.search(r"ytInitialPlayerResponse\s*=\s*(\{.+?\});", rh.text)
+            m_pr = re.search(r"ytInitialPlayerResponse\s*=\s*\{", rh.text)
             if m_pr:
                 try:
-                    pr = json.loads(m_pr.group(1))
+                    brace_pos = rh.text.find("{", m_pr.start())
+                    pr, _ = json.JSONDecoder().raw_decode(rh.text, brace_pos)
                     vd = pr.get("videoDetails") or {}
                     mf = (pr.get("microformat") or {}).get("playerMicroformatRenderer") or {}
                     meta["title"] = vd.get("title") or meta["title"]
