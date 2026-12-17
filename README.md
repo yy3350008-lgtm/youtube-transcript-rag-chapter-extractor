@@ -2,6 +2,8 @@
 
 Extract **multi-language YouTube video transcripts, metadata, timestamped chapter timelines, clickable `youtu.be/<id>?t=<sec>` deep-links, and vector-ready AI/RAG Markdown chunks** at **$1.50 per 1,000 videos** — using pure async HTTP (`128–256 MB` RAM, **zero headless browser overhead**).
 
+> **Free Tier Calculator**: Apify's **$5.00/mo free Starter credit** processes **1,660+ YouTube videos/month** with multi-language transcripts, chapter timelines, and clickable timestamped RAG chunks (the 1-Click test costs **<$0.01**, zero headless browser).
+
 > **Zero-Config 1-Click Test**: Click **Start** with the default 3Blue1Brown & Andrej Karpathy video URLs to extract full subtitles, timestamped chapters, and semantic RAG/MCP chunks immediately.
 
 ## Real Output Sample (Dataset Row + Preview Table)
@@ -124,3 +126,8 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 ### 3. Open-Source 10-in-1 B2B & RAG MCP Server
 Also supported out of the box via `apify-b2b-rag-mcp-server` (`extract_youtube_transcript_and_rag_chapters`) for multi-tool AI agent pipelines in LangGraph, CrewAI, n8n, Make, and Zapier.
+
+### 1-Command Claude Code CLI Setup
+```bash
+claude mcp add --transport sse apify-youtube-transcript-rag-chapter-extractor "https://mcp.apify.com/sse?actors=ponderable_zeitgeist/youtube-transcript-rag-chapter-extractor" --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+```

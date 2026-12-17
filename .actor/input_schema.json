@@ -30,6 +30,9 @@
         "zh",
         "es",
         "ja"
+      ],
+      "prefill": [
+        "en"
       ]
     },
     "targetChunkChars": {
@@ -38,7 +41,8 @@
       "description": "Approximate character budget per timestamped semantic RAG chunk.",
       "default": 1400,
       "minimum": 300,
-      "maximum": 8000
+      "maximum": 8000,
+      "prefill": 1200
     },
     "includeFullTranscriptText": {
       "title": "Include Full Merged Transcript in Dataset Row",
