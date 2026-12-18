@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "youtube-transcript-rag-chapter-extractor",
-  "title": "YouTube Transcript, Timestamped Chapters & AI RAG Scraper",
-  "description": "Extract YouTube transcripts, metadata, timestamped chapters & semantic AI/RAG Markdown chunks ($1.50/1K, zero browser) with clickable timestamp deep-links, SHA-256 IDs & MCP envelopes.",
+  "title": "YouTube Transcript, Chapters & AI Markdown Scraper",
+  "description": "Extract multi-language YouTube transcripts, auto-generated subtitles, video metadata, timestamped chapters & clickable deep-link AI/RAG Markdown chunks ($3.00/1K videos + $0.50/1K chunks — 1,400+ videos free/mo). Pure HTTP, zero headless browser.",
   "version": "0.0",
   "buildTag": "latest",
   "categories": [
